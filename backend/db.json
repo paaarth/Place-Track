@@ -1,66 +1,10 @@
 {
   "users": [
     {
-      "id": "1",
-      "username": "Prasad@123",
-      "password": 12345,
-      "role": "admin",
-      "isLoggedIn": false
-    },
-    {
-      "id": "2",
-      "username": "user@123",
-      "password": 12345,
-      "role": "user",
-      "isLoggedIn": true
-    },
-    {
-      "username": "abc",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "OxKGAPMpqwE"
-    },
-    {
-      "username": "TYP2730",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "gpSJUa7mrjs"
-    },
-    {
-      "username": "abc",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "2EHw6qxTP74"
-    },
-    {
-      "username": "abcd",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "XLBuapZBA4M"
-    },
-    {
-      "username": "abcde",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "XXfPYjW1f_M"
-    },
-    {
-      "username": "TYP27301",
-      "password": "123",
-      "role": "admin",
-      "isLoggedIn": false,
-      "id": "YIyOP-rYb3M"
-    },
-    {
       "username": "Parth",
       "password": "parth1303",
       "role": "admin",
-      "isLoggedIn": true,
+      "isLoggedIn": false,
       "id": "McuxgtCFAjU"
     }
   ],
