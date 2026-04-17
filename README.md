@@ -82,7 +82,7 @@ src/
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/your-username/placetrack.git
+git clone https://github.com/paaarth/placetrack.git
 cd placetrack
 npm install
 ```
